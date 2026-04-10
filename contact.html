@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | A2 Property Solutions</title>
+  <meta name="description" content="Request a free estimate from A2 Property Solutions for bathroom work, yard cleanup, painting, property maintenance, handyman work, and select HVAC services in Southwest Florida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="A2 Property Solutions home">
+          <span class="brand-mark">A2</span>
+          <span class="brand-copy">
+            <strong>A2 Property Solutions</strong>
+            <small>Property Maintenance &amp; Home Services</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html" class="is-active">Contact</a>
+          <a href="contact.html" class="button button-primary button-nav">Get a Free Estimate</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero section page-hero-contact">
+        <div class="container narrow reveal">
+          <span class="eyebrow">Contact Us</span>
+          <h1>Request service or a free estimate</h1>
+          <p>Tell us about your bathroom, yard, painting, handyman, property maintenance, or HVAC-related needs and we'll help you plan the right next step in Southwest Florida.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="contact-panel reveal">
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Professional service across Southwest Florida</h2>
+            <p>We serve Fort Myers, Cape Coral, Lehigh Acres, Bonita Springs, Estero, Fort Myers Beach, Sanibel Island, and Naples.</p>
+            <div class="contact-cards">
+              <div class="contact-card">
+                <strong>Phone</strong>
+                <span>Number to be added</span>
+              </div>
+              <div class="contact-card">
+                <strong>Email</strong>
+                <span>Email to be added</span>
+              </div>
+              <div class="contact-card">
+                <strong>Hours</strong>
+                <span>Monday to Saturday by appointment</span>
+              </div>
+            </div>
+            <div class="map-card">
+              <iframe title="Map of Southwest Florida service area" src="https://www.google.com/maps?q=Fort%20Myers%20Florida&amp;z=8&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+          <div class="form-panel reveal" id="service-request">
+            <form class="service-form">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your full name">
+              </div>
+              <div class="form-row">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="Best phone number">
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="Your email address">
+              </div>
+              <div class="form-row">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service">
+                  <option>Bathroom Services</option>
+                  <option>Yard &amp; Outdoor Services</option>
+                  <option>Interior Home Services</option>
+                  <option>Exterior Home Services</option>
+                  <option>Property Maintenance</option>
+                  <option>Handyman Services</option>
+                  <option>HVAC Support</option>
+                  <option>Other / Not Sure Yet</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="location">Property Location</label>
+                <input id="location" name="location" type="text" placeholder="City or community">
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell us about your project or service request"></textarea>
+              </div>
+              <button class="button button-primary form-submit" type="submit">Request a Free Estimate</button>
+              <p class="form-note">This demo form is ready to connect to your preferred email, CRM, or form service.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark">A2</span>
+            <span class="brand-copy">
+              <strong>A2 Property Solutions</strong>
+              <small>Property Maintenance &amp; Home Services</small>
+            </span>
+          </a>
+          <p>A trusted local company providing professional property maintenance, bathroom updates, outdoor services, and home care across Southwest Florida.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+        </div>
+        <div>
+          <h3>Service Area</h3>
+          <p>Fort Myers, Cape Coral, Lehigh Acres, Bonita Springs, Estero, Fort Myers Beach, Sanibel Island, and Naples.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Phone number coming soon</p>
+          <p>Email coming soon</p>
+        </div>
+      </div>
+    </footer>
+
+    <a class="floating-call" href="#service-request" aria-label="Request service">Call Now</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
